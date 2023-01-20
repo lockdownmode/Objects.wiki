@@ -11,4 +11,13 @@ const person = {
   },
 };
 
+The syntax always follows this pattern:
+
+const objectName = {
+  member1Name: member1Value,
+  member2Name: member2Value,
+  member3Name: member3Value,
+};
+
+
 
